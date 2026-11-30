@@ -23,8 +23,10 @@ trade has filled yet.
 
 ## Grade (local, driver process)
 
-- Net PnL: TBD
-- Trades: TBD
-- Win rate: TBD
-- Max drawdown: TBD
-- Rejected: TBD
+- Net PnL: +$7.608160
+- Trades: 4
+- Win rate: 100%
+- Max drawdown: 0.50%
+- Rejected: 0
+- Fees: $0.427930 (2x fees: +$7.177453)
+- action_log_sha256: 4d4a81afa32a015e7c357ab4d475c2520d7c2911aa6b9acf9111fef0f1f095e5
